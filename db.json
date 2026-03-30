@@ -1,0 +1,62 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@email.com",
+      "password": "admin123"
+    },
+    {
+      "id": "8de6",
+      "email": "user@email.com",
+      "password": "usr123"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "1",
+      "userId": 1,
+      "pickup": "Indiranagar",
+      "drop": "Airport",
+      "service": "airport",
+      "date": "2026-03-25"
+    },
+    {
+      "id": "ed5a",
+      "userId": "8de6",
+      "pickup": "IBLUR",
+      "drop": "Koramangala 5th block",
+      "service": "city",
+      "date": "2026-03-24"
+    },
+    {
+      "id": "8c55",
+      "userId": "8de6",
+      "pickup": "HSR Layout",
+      "drop": "Jayanagar",
+      "service": "city",
+      "date": "2026-03-31"
+    }
+  ],
+  "services": [
+    {
+      "id": "1",
+      "name": "City Ride",
+      "description": "Quick rides within the city"
+    },
+    {
+      "id": "2",
+      "name": "Airport Transfer",
+      "description": "Pickup and drop to airport"
+    },
+    {
+      "id": "3",
+      "name": "Outstation",
+      "description": "Long distance travel"
+    },
+    {
+      "id": "4",
+      "name": "Corporate",
+      "description": "Business travel solutions"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+.page-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.main-content {
+  flex: 1;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  /* background: #f4f4f4; */
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.link-btn {
+  display: inline-block;
+
+  padding: 14px 28px;
+  margin-top: 20px;
+
+  background-color: #ffcc00;
+  color: #000;
+
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+
+  border-radius: 6px;
+
+  transition: all 0.3s ease;
+}
+
+.book-btn {
+  padding: 12px 25px;
+  margin-top: 20px;
+  background: #ffcc00;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  color: white;
+}

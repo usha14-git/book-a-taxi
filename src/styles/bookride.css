@@ -1,0 +1,38 @@
+.booking-section {
+  padding: 80px 20px;
+  text-align: center;
+  background: #f5f5f5;
+}
+
+.booking-form {
+  max-width: 500px;
+  margin: 40px auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.booking-form input,
+.booking-form select {
+  padding: 12px;
+  font-size: 16px;
+
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.booking-form button {
+  padding: 14px;
+
+  border: none;
+  border-radius: 4px;
+
+  background: #ffcc00;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.booking-form button:hover {
+  background: #e6b800;
+}

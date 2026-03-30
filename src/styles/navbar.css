@@ -1,0 +1,52 @@
+/* Navbar container */
+/* navbar.css */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: #111;
+  color: white;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+}
+
+/* Visited link */
+.navbar a:visited {
+  color: white;
+}
+
+/* Hover effect */
+.navbar a:hover {
+  color: #ffcc00;
+}
+
+/* Active click */
+.navbar a:active {
+  color: #ffcc00;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.logo span {
+  color: #ffcc00;
+  font-weight: 800;
+}

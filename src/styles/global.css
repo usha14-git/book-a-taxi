@@ -1,0 +1,13 @@
+/* global.css */
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.button-primary {
+  background: #ffcc00;
+  padding: 12px 24px;
+  border: none;
+  cursor: pointer;
+}
